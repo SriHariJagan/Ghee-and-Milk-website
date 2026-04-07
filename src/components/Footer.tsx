@@ -6,7 +6,7 @@ const Footer = () => (
     <div className="container mx-auto px-4 lg:px-8">
       <div className="flex flex-col md:flex-row items-center justify-between gap-6">
         <div>
-          <img src={logo} alt="PureDairy Farm Fresh" className="h-24" />
+          <img src={logo} alt="PureDairy Farm Fresh" className="h-28" />
           <p className="font-body text-sm text-background/60 mt-1">Pure milk & ghee, delivered fresh.</p>
         </div>
 
